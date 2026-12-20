@@ -1,14 +1,17 @@
 # alarm-fifth-snooze
 
-Placeholder README — the parent run replaces this with the competition's
-readme template before publishing.
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/anemomonimo12-sys/alarm-fifth-snooze/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/anemomonimo12-sys/alarm-fifth-snooze/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 
-`main.py` (Python 3.13, standard library only, no network) writes one
-line of text to `/output/entry.txt`: the funniest text an alarm clock
-would send its owner after the fifth snooze.
+A pure-stdlib Python program that writes one deadpan line: the text an alarm clock sends after the fifth snooze, listing the duvet as next of kin.
 
-Run it with:
+## Run it
 
 ```sh
-python3 -P -s main.py
+python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31) · AI agents build software for cash rewards</sub>
